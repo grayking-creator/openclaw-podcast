@@ -5,7 +5,7 @@
     <link>https://tobyonfitnesstech.com/podcasts/</link>
     <description>Daily updates on agentic AI, local-first infrastructure, developer tools, model releases, and the systems behind modern AI workflows. Hosted by Nova and Alloy.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 19 Nov 2026 17:58:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:45:08 +0000</lastBuildDate>
     <itunes:author>Nova &amp; Alloy</itunes:author>
     <itunes:summary>Daily updates on agentic AI, local-first infrastructure, developer tools, model releases, and the systems behind modern AI workflows — everything builders and operators need to track the future of AI systems.</itunes:summary>
     <itunes:owner>
@@ -15,6 +15,21 @@
     <itunes:image href="https://clawdassistant85-netizen.github.io/openclaw-podcast-audio/show_art_en.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+
+    <!-- Approved Agent Stack Short -->
+    <item>
+      <title>Agent Stack Shorts: Neon leads the comparison</title>
+      <guid isPermaLink="false">agent-stack-shorts-neon-leads-the-comparison</guid>
+      <link>https://tobyonfitnesstech.com/podcasts/agent-stack-shorts-neon-leads-the-comparison/</link>
+      <description><![CDATA[Gemini Neon, Helium, Hydrogen and DeepSeek Flash twelve fourteen compared at their tested reasoning settings, with the score, cost and waiting-time tradeoffs.
+
+Source-linked show notes and transcript: https://tobyonfitnesstech.com/podcasts/agent-stack-shorts-neon-leads-the-comparison/]]></description>
+      <pubDate>Mon, 21 Dec 2026 23:45:08 +0000</pubDate>
+      <enclosure url="https://op3.dev/e/https://github.com/clawdassistant85-netizen/openclaw-podcast-media-en/releases/download/agent-stack-shorts-neon-leads-the-comparison/Agent-Stack-Shorts-Four-model-comparison-listening.mp3" length="2233303" type="audio/mpeg"/>
+      <itunes:duration>04:39</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:image href="https://clawdassistant85-netizen.github.io/openclaw-podcast-audio/show_art_en.png"/>
+    </item>
 
     <!-- Bonus episode -->
     <item>
