@@ -5,7 +5,7 @@
     <link>https://tobyonfitnesstech.com/podcasts/</link>
     <description>Daily updates on agentic AI, local-first infrastructure, developer tools, model releases, and the systems behind modern AI workflows. Hosted by Nova and Alloy.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:04:40 +0000</lastBuildDate>
     <itunes:author>Nova &amp; Alloy</itunes:author>
     <itunes:summary>Daily updates on agentic AI, local-first infrastructure, developer tools, model releases, and the systems behind modern AI workflows — everything builders and operators need to track the future of AI systems.</itunes:summary>
     <itunes:owner>
@@ -15,6 +15,20 @@
     <itunes:image href="https://clawdassistant85-netizen.github.io/openclaw-podcast-audio/show_art_en.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+
+    <!-- Approved unnumbered Agent Stack Daily -->
+    <item>
+      <title>Agent Stack Daily: What Opus 5.6 Changes</title>
+      <guid isPermaLink="false">agent-stack-daily-what-opus-5-6-changes</guid>
+      <link>https://tobyonfitnesstech.com/podcasts/agent-stack-daily-what-opus-5-6-changes/</link>
+      <description><![CDATA[Nova and Alloy cover the Claude Opus and Sonnet 5.6 launch, OpenAI Voyager and playable game prototypes, Meta Muse, and updates to OpenCode, Claude Code...
+Show notes: https://tobyonfitnesstech.com/podcasts/agent-stack-daily-what-opus-5-6-changes/]]></description>
+      <pubDate>Tue, 22 Dec 2026 16:04:40 +0000</pubDate>
+      <enclosure url="https://op3.dev/e/https://github.com/clawdassistant85-netizen/openclaw-podcast-media-en/releases/download/agent-stack-daily-what-opus-5-6-changes/Agent-Stack-Daily-What-Opus-Changes.mp3" length="12370148" type="audio/mpeg"/>
+      <itunes:duration>20:37</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:image href="https://clawdassistant85-netizen.github.io/openclaw-podcast-audio/show_art_en.png"/>
+    </item>
 
     <!-- Approved Agent Stack Short -->
     <item>
