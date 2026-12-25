@@ -5,7 +5,7 @@
     <link>https://tobyonfitnesstech.com/podcasts/</link>
     <description>Daily updates on agentic AI, local-first infrastructure, developer tools, model releases, and the systems behind modern AI workflows. Hosted by Nova and Alloy.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:04:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:30:15 +0000</lastBuildDate>
     <itunes:author>Nova &amp; Alloy</itunes:author>
     <itunes:summary>Daily updates on agentic AI, local-first infrastructure, developer tools, model releases, and the systems behind modern AI workflows — everything builders and operators need to track the future of AI systems.</itunes:summary>
     <itunes:owner>
@@ -15,6 +15,20 @@
     <itunes:image href="https://clawdassistant85-netizen.github.io/openclaw-podcast-audio/show_art_en.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+
+    <!-- Approved Agent Stack Short -->
+    <item>
+      <title>Agent Stack Shorts: New Model Weights and Better Transcripts</title>
+      <guid isPermaLink="false">agent-stack-shorts-new-model-weights-and-better-transcripts</guid>
+      <link>https://tobyonfitnesstech.com/podcasts/agent-stack-shorts-new-model-weights-and-better-transcripts/</link>
+      <description><![CDATA[Alloy covers Hy4.1 Flash and GLM-5.4 downloads, OpenAI’s read-only pull request reviewer, and Mistral’s Voxtral 3.1 transcription preview.
+Show notes: https://tobyonfitnesstech.com/podcasts/agent-stack-shorts-new-model-weights-and-better-transcripts/]]></description>
+      <pubDate>Fri, 25 Dec 2026 23:30:15 +0000</pubDate>
+      <enclosure url="https://op3.dev/e/https://github.com/clawdassistant85-netizen/openclaw-podcast-media-en/releases/download/agent-stack-shorts-new-model-weights-and-better-transcripts/Agent-Stack-Shorts-New-Model-Weights-and-Better-Transcripts.mp3" length="2291184" type="audio/mpeg"/>
+      <itunes:duration>06:22</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:image href="https://clawdassistant85-netizen.github.io/openclaw-podcast-audio/show_art_en.png"/>
+    </item>
 
     <!-- Approved unnumbered Agent Stack Daily -->
     <item>
