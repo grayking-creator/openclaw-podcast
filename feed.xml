@@ -5,7 +5,7 @@
     <link>https://tobyonfitnesstech.com/podcasts/</link>
     <description>Daily updates on agentic AI, local-first infrastructure, developer tools, model releases, and the systems behind modern AI workflows. Hosted by Nova and Alloy.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:30:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:48:21 +0000</lastBuildDate>
     <itunes:author>Nova &amp; Alloy</itunes:author>
     <itunes:summary>Daily updates on agentic AI, local-first infrastructure, developer tools, model releases, and the systems behind modern AI workflows — everything builders and operators need to track the future of AI systems.</itunes:summary>
     <itunes:owner>
@@ -17,7 +17,23 @@
     <itunes:explicit>false</itunes:explicit>
 
     <!-- Approved Agent Stack Short -->
+    
+    <!-- Bonus episode -->
     <item>
+      <title>Agent Stack Shorts: Voice Agents and Transparent Art</title>
+      <guid isPermaLink="false">agent-stack-shorts-voice-agents-and-transparent-art</guid>
+      <link>https://tobyonfitnesstech.com/podcasts/agent-stack-shorts-voice-agents-and-transparent-art/</link>
+      <description><![CDATA[Alloy covers Qwen Audio 4, open-weight MiniCPM-o 5.5 and its Mac desktop app, and Qwen Image 3.5 transparent artwork.
+
+Show notes: https://tobyonfitnesstech.com/podcasts/agent-stack-shorts-voice-agents-and-transparent-art/]]></description>
+      <pubDate>Thu, 31 Dec 2026 13:48:21 +0000</pubDate>
+      <enclosure url="https://op3.dev/e/https://github.com/clawdassistant85-netizen/openclaw-podcast-media-en/releases/download/agent-stack-shorts-voice-agents-and-transparent-art/Agent-Stack-Shorts-Voice-Agents-and-Transparent-Art.mp3" length="2607840" type="audio/mpeg"/>
+      <itunes:duration>07:15</itunes:duration>
+      
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:image href="https://clawdassistant85-netizen.github.io/openclaw-podcast-audio/show_art_en.png"/>
+    </item>
+<item>
       <title>Agent Stack Shorts: New Model Weights and Better Transcripts</title>
       <guid isPermaLink="false">agent-stack-shorts-new-model-weights-and-better-transcripts</guid>
       <link>https://tobyonfitnesstech.com/podcasts/agent-stack-shorts-new-model-weights-and-better-transcripts/</link>
